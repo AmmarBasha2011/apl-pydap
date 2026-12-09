@@ -1,20 +1,20 @@
 {
-  "name": "pydap",
-  "package": "pydap",
-  "version": "1.0.0",
-  "title": "مكتبة pydap — مكتبة pydap للغة APL للغة APL",
-  "description": "مكتبة pydap للغة APL. كلمات عربية للغة APL تلف حزمة pydap.",
-  "entry": "pydap_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pydap"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pydap"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pydap"
+ "name": "pydap",
+ "package": "pydap",
+ "version": "1.0.0",
+ "title": "مكتبة pydap للغة APL",
+ "description": "مكتبة pydap للغة APL. كلمات عربية للغة APL تلف حزمة pydap.",
+ "entry": "pydap_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pydap"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pydap"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pydap"
 }
