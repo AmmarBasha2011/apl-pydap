@@ -3,7 +3,7 @@
  "package": "pydap",
  "version": "1.0.0",
  "title": "مكتبة pydap للغة APL",
- "description": "مكتبة pydap للغة APL. كلمات عربية للغة APL تلف حزمة pydap.",
+ "description": "قراءة بيانات علمية عبر بروتوكول الوصول بأسماء عربية: الطلبات والمصادقة والتحليل.",
  "entry": "pydap_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
